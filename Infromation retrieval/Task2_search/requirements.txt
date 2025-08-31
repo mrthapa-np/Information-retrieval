@@ -1,0 +1,10 @@
+feedparser
+scikit-learn
+pandas
+numpy
+joblib
+matplotlib
+flask
+requests
+streamlit
+plotly
